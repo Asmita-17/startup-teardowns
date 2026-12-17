@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indian AI startup teardowns | Asmita Parmar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#0b0b0b,#eef6f1);--mute:light-dark(#555,#a9bcb2);--g:#00a86b;--gd:light-dark(#00764b,#5fe0ae);--pk:light-dark(#ffd6e0,#4a2531);--pkink:light-dark(#5a1228,#ffd6e0);--line:light-dark(#e6e6e6,#1d3a2d);--card:light-dark(#f6faf8,#0a2318)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0 0 10px}p{margin:0 0 10px;max-width:70ch}a{color:inherit}
+.w{max-width:1200px;margin:0 auto;padding:0 20px}.mute{color:var(--mute)}.small{font-size:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--g);color:#fff;padding:34px 0 30px}
+.hero .tag{font-weight:600;font-size:15px;opacity:.9;margin-bottom:10px}
+.hero h1{font-size:clamp(32px,5vw,50px);font-weight:800;max-width:22ch}
+.hero p{font-size:18px;max-width:62ch}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pick a{background:#fff;color:#0b0b0b;text-decoration:none;font-weight:700;border-radius:999px;padding:8px 16px;min-height:40px;display:inline-flex;align-items:center}
+.pick a:focus-visible{outline:3px solid var(--pk);outline-offset:2px}
+</style>
+<header class="hero"><div class="w">
+ <div class="tag">Product teardowns · December 2026 · Asmita Parmar</div>
+ <h1>Five Indian AI startups, taken apart, with one idea for each</h1>
+ <p>Each teardown covers what the product does, who hires it for what job, what works, the gap I would worry about, and one idea I would test first, with the metric I would use to judge it. All from public information.</p>
+ <nav class="pick" id="pick" aria-label="Jump to a startup"></nav>
+</div></header>
+
+<style>
+.cmp{padding:34px 0 10px}
+.cmp h2{font-size:clamp(24px,3.4vw,32px);font-weight:800}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-weight:800}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;font-weight:700}}
+</style>
+<section class="cmp"><div class="w">
+ <h2>At a glance</h2>
+ <div class="scroll"><table class="stack" id="glance"><thead><tr><th>Startup</th><th>What it does</th><th>Type</th><th>Gap I'd worry about</th><th>My idea</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<style>
+.list{padding:20px 0 30px;display:grid;gap:22px}
+.co{background:var(--card);border-radius:10px;padding:24px;scroll-margin-top:16px}
+.co .top{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:baseline;margin-bottom:6px}
+.co h2{font-size:clamp(24px,3.2vw,30px);font-weight:800;margin:0}
+.co .type{font-size:13px;font-weight:700;background:var(--g);color:#fff;border-radius:4px;padding:2px 8px}
+.co .line{font-size:18px;color:var(--mute);margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.grid div{background:var(--bg);border-radius:8px;padding:14px 16px}
+.grid h3{font-size:16px;margin-bottom:6px}
+.grid p{font-size:15px;margin:0}
+.idea{background:var(--pk)!important;color:var(--pkink)}
+.idea h3{color:var(--pkink)}
+.nums{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.nums span{border-top:4px solid var(--g);padding:6px 10px 0 0;font-size:14px;margin-right:12px}
+.nums b{display:block;font-size:20px;font-weight:800}
+.more{margin-top:14px;font-weight:700}
+.more a{color:var(--gd)}
+.src{margin-top:10px;font-size:13px;color:var(--mute)}
+</style>
+<main class="w list" id="list"></main>
+
+<footer style="border-top:1px solid var(--line);padding:26px 0 40px"><div class="w small mute">
+ <p>Independent analysis by Asmita Parmar, based on public reporting listed under each startup. Not affiliated with any of these companies. Ideas and metrics are my own proposals.</p>
+</div></footer>
+
+<script>
+{
+const D=[
+{id:"rocket",what:"AI app builder that also researches what to build",name:"Rocket",type:"AI app builder",city:"Surat and Palo Alto",line:"Turns a plain-English idea into a production-ready web or mobile app, and since Rocket 1.0 also researches what to build and tracks competitors after launch.",
+ nums:[["1.5M","users in 180 countries (Apr 2026)"],["$15M","seed led by Salesforce Ventures and Accel"],["$4.5M","annual recurring revenue three months after launch"]],
+ job:"When I have an idea, I want to know whether it is worth building and then get a real app quickly, so I don't waste months on the wrong thing.",
+ works:"Goes beyond prototypes to production apps, fits next to rivals (native mobile apps on an existing Supabase backend), and moves upstream into deciding what to build, which few app builders touch.",
+ gap:"Users must trust AI-written strategy reports; one confidently wrong report can cost trust in the whole platform. Solve, Build and Intelligence also risk spreading a small team thin.",
+ idea:"An evidence score on every recommendation (sources and confidence) plus the cheapest test to try first, such as a one-click landing page with a waitlist.",
+ metric:"Share of Solve reports that lead to a Build project within 7 days",
+ short:"AI strategy reports users may not trust",ideaShort:"Evidence score and a cheapest test for each recommendation",
+ src:"TechCrunch (Sep 2025, Apr 2026); Analytics India Magazine; Salesforce Ventures"},
+{id:"bolna",what:"Voice AI agents for business calls in 10+ Indian languages",name:"Bolna",type:"Voice AI for businesses",city:"Bengaluru",line:"A self-serve platform for companies to build, test, deploy and monitor multilingual voice AI agents for support, collections, hiring and sales calls.",
+ nums:[["200K+","calls a day across 10+ Indian languages (Jan 2026)"],["$6.3M","seed led by General Catalyst"],["1B+","voice calls a day in India"]],
+ job:"When call volume grows faster than my team, I want an agent that handles routine calls in the customer's own language, so people only take the calls that need a human.",
+ works:"Weeks of custom agent work become self-serve, it is built for Indian accents and code-switching, and it can pick the best model for each language.",
+ gap:"Model providers are shipping their own voice-agent tools, which thins out the orchestration layer. Badly handled outgoing AI calls can also damage trust and run into calling rules.",
+ idea:"A call-quality scorecard per language: task completed, handover to a human, language-switch errors and sentiment, with side-by-side model tests.",
+ metric:"Task completion rate per call, by language",
+ short:"Model providers building their own voice agents",ideaShort:"Call-quality scorecard and model tests per language",
+ src:"TechCrunch (Jan 2026); Bolna press release; Inc42; StartupTalky"},
+{id:"speakx",what:"AI coach for speaking English with confidence",name:"SpeakX",type:"AI spoken-English coach",city:"Gurugram",line:"An AI app for practising spoken English through simulated conversations, with instant feedback on pronunciation, fluency and tone, for people who know basic English but lack confidence.",
+ nums:[["10M+","learners reached, per NITI Aayog"],["$16M","pre-Series B led by WestBridge"],["₹300","a month, roughly"]],
+ job:"When I have an interview or a new job coming up, I want to practise speaking English without being judged, so I sound confident when it matters.",
+ works:"A sharp target user (stuck in the middle, not beginners), demand that pulled growth without heavy sales, lean use of Google's AI, and a focus on profit.",
+ gap:"The product has a built-in ending: once learners feel confident, why keep paying? Progress is also hard to prove against ELSA, free chatbots and Duolingo's AI calls.",
+ idea:"A monthly 3-minute speaking check-up scored on a fixed rubric, a job-ready track by target role, and a shareable progress report.",
+ metric:"Month-3 retention of learners who take the check-up vs those who don't",
+ short:"Learners leave once they feel confident",ideaShort:"Monthly speaking check-up with a shareable report",
+ src:"Analytics India Magazine; YourStory; Indian Startup News; Inc42; NITI Aayog Frontier Tech hub"},
+{id:"sarvam",what:"Voice-first AI assistant in 22 Indian languages",name:"Sarvam (Indus)",type:"Made-in-India AI assistant",city:"Bengaluru",line:"Indus is Sarvam's voice-first AI assistant in 22 Indian languages, powered by models built in India; it launched in beta in February 2026.",
+ nums:[["22","Indian languages, with code-switching"],["105B","parameter model unveiled Feb 2026"],["$50M+","raised; valued about $200M (Mar 2026 report)"]],
+ job:"When I need help understanding or writing something, I want to just ask in my language, out loud, and get an answer I can trust.",
+ works:"Voice first for people who would rather speak than type, real depth in Indian languages, and distribution deals beyond smartphones, including Nokia feature phones.",
+ gap:"A waitlist at launch sends people back to ChatGPT and Gemini, which are free and already on their phones. As a general assistant, it has no clear reason to switch.",
+ idea:"One wedge job: explaining government schemes and forms in your own language, answered only from official sources, working on slow connections and feature phones.",
+ metric:"Weekly active voice users asking in a language other than English",
+ short:"No clear reason to switch from ChatGPT or Gemini",ideaShort:"Government schemes and forms in your language, from official sources",
+ src:"TechCrunch (Feb 2026); Outlook Business; Business Today; ThePrint; TechNews"},
+{id:"dashverse",what:"AI-made comics and micro-drama apps",name:"Dashverse",type:"AI entertainment",city:"Bengaluru, San Francisco and London",line:"Makes AI-assisted comics and micro-dramas: Dashtoon for reading comics, Dashtoon Studio for creating them, DashReels for short drama episodes and Frameo.AI for AI video.",
+ nums:[["20M+","users worldwide, the company says"],["5M","DashReels downloads in its first month"],["$13M","Series A led by Peak XV"]],
+ job:"Viewers: when I have a few minutes, I want a gripping story I can't stop watching. Creators: when I can't draw or film, I want to turn my story into something people watch.",
+ works:"AI cuts the cost of each series so many more stories can be tried, the team knows the binge-serial model from Pocket FM, and creator tools feed the viewing apps.",
+ gap:"Growth paid for with marketing only works if users pay back what they cost. Cheap content can also start to feel the same.",
+ idea:"A three-episode pilot for every new series, shown to small groups first; fully produce only the series viewers keep watching.",
+ metric:"Episode 1 to episode 2 continuation rate for new series",
+ short:"Paid-marketing growth and content that feels the same",ideaShort:"Three-episode pilots before producing a full series",
+ src:"Entrackr; Entrepreneur India; Dealroom; Indian Startup Times; TechCrunch (2023)"}];
+const MEDIUM={rocket:"",bolna:"",speakx:"",sarvam:"",dashverse:""};
+const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e};
+const pick=document.getElementById("pick"),tb=document.querySelector("#glance tbody"),list=document.getElementById("list");
+for(const d of D){
+ const a=el("a",null,d.name);a.href="#"+d.id;pick.append(a);
+ const tr=document.createElement("tr");
+ [["Startup",d.name],["What it does",d.what],["Type",d.type],["Gap I'd worry about",d.short],["My idea",d.ideaShort]].forEach(([l,v],i)=>{const td=el("td",null,v);td.dataset.l=l;if(i===0){td.textContent="";const x=el("a",null,v);x.href="#"+d.id;td.append(x)}tr.append(td)});
+ tb.append(tr);
+ const s=el("section","co");s.id=d.id;
+ const top=el("div","top");top.append(el("h2",null,d.name),el("span","type",d.type),el("span","small mute",d.city));
+ s.append(top,el("p","line",d.line));
+ const n=el("div","nums");for(const[b,t]of d.nums){const sp=el("span");sp.append(el("b",null,b),document.createTextNode(t));n.append(sp)}s.append(n);
+ const g=el("div","grid");
+ for(const[h,t,c]of[["The job users hire it for",d.job],["What works",d.works],["The gap I'd worry about",d.gap],["My idea",d.idea,"idea"],["How I'd measure it",d.metric,"idea"]]){const b=el("div",c||null);b.append(el("h3",null,h),el("p",null,t));g.append(b)}
+ s.append(g);
+ if(MEDIUM[d.id]&&/^https:\/\//.test(MEDIUM[d.id])){const m=el("p","more");const a2=el("a",null,"Read the full teardown on Medium");a2.href=MEDIUM[d.id];m.append(a2);s.append(m)}
+ s.append(el("p","src","Sources: "+d.src));
+ list.append(s);
+}
+}
+</script>
+</body>
+</html>
